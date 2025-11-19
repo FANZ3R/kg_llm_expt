@@ -1,0 +1,12 @@
+# Memory-Efficient LLM-Based Knowledge Graph Extraction
+# Minimal dependencies for low-memory environments
+
+# Core dependencies
+requests>=2.31.0           # For API calls
+neo4j>=5.14.0             # Neo4j driver
+pandas>=2.0.0             # Data processing (used sparingly)
+python-dotenv>=1.0.0      # Environment variables
+tqdm>=4.66.0              # Progress bars
+
+# Optional but recommended
+openpyxl>=3.1.0          # For Excel support (optional)
